@@ -1,0 +1,1 @@
+package edu.yeditepe.comp301.vehicle.dto; import jakarta.validation.constraints.*; public record CustomerRequest(@NotBlank String fullName,@Email @NotBlank String email,String phone){}
